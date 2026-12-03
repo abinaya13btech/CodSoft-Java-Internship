@@ -1,0 +1,33 @@
+# CodSoft Java Development Internship
+
+## About
+This repository contains three Java projects
+completed as part of my CodSoft internship.
+
+## Task 1: Number Guessing Game
+- Generates a random number.
+- Accepts user guesses.
+- Provides high and low feedback.
+- Limits the number of attempts.
+- Displays the score.
+
+## Task 2: Student Grade Calculator
+- Accepts student name and subject marks.
+- Calculates total marks.
+- Calculates average percentage.
+- Displays grade and pass/fail result.
+
+## Task 3: ATM Interface
+- Checks account balance.
+- Deposits money.
+- Withdraws money.
+- Validates transactions.
+- Displays updated balance.
+
+## Technologies Used
+- Java
+- VS Code
+- JDK
+
+## Author
+Abinaya
